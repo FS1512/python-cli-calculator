@@ -11,17 +11,6 @@ It is a basic command-line calculator that is developed using Python. It's inten
 * **User-Friendly Interface:** The calculator gives the user clear instructions and prompts.  
 * **Continuous Operation:** The program operates continuously, and you are able to do a series of calculations without having to restart.
 
-## **How to Run**
-
-1. **Clone the Repository:**  
-   git clone \[https://github.com/your-username/your-repository.git\](https://github.com/your-username/your-repository.git)
-
-2. **Move to the Project Directory:**  
-   cd your-repository
-
-3. **Run the Script:**  
-   python calculator.py
-
 ## **Example Usage**
 
 Welcome to the simple Python calculator\!
